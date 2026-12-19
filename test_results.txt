@@ -1,0 +1,72 @@
+
+=== math ===
+[PASS] rotl_examples
+[PASS] rotl_boundaries
+[PASS] rotl_wrap
+[PASS] sbox_example
+[PASS] sbox_all
+[PASS] sbox_invalid
+[PASS] lt_example
+[PASS] lt_boundary
+[PASS] lt_linear
+[PASS] mul_examples
+[PASS] div_examples
+[PASS] alpha_inverse
+[PASS] alpha_inverse_random
+[PASS] gf8_manual
+[PASS] endian_roundtrip
+
+=== key_setup ===
+[PASS] padding
+[PASS] padding_boundaries
+[PASS] invalid_key
+[PASS] eight_words
+[PASS] expanded_words
+[PASS] key_manual_k0
+[PASS] key_group_regression
+
+=== iv_setup ===
+[PASS] iv_endian
+[PASS] invalid_iv
+[PASS] iv_group_manual
+[PASS] iv_group_regression
+[PASS] serpent_and_mapping
+[PASS] iv_python_snapshot_state
+
+=== lfsr ===
+[PASS] group_vector
+[PASS] manual_vector
+[PASS] zero_state
+[PASS] many_steps
+
+=== fsm ===
+[PASS] mux_even
+[PASS] mux_odd
+[PASS] trans_manual
+[PASS] fsm_odd
+[PASS] fsm_even
+[PASS] fsm_overflow
+
+=== gen_key_stream ===
+[PASS] gen_manual
+[PASS] gen_nonzero
+[PASS] gen_cancel
+[PASS] gen_preserve
+[PASS] gen_first_four
+
+=== system ===
+[PASS] reference_first_block
+[PASS] reference_all_160
+[PASS] length_and_prefix
+[PASS] chunked_stream
+[PASS] sensitivity
+[PASS] zero_plaintext
+[PASS] encrypt_decrypt
+[PASS] in_place_and_chunked_xor
+[PASS] invalid_inputs
+[PASS] group_regression
+[PASS] estream_digest
+[PASS] independent_contexts
+[PASS] mixed_generate_xor
+
+TOTAL: 56 | PASS: 56 | FAIL: 0

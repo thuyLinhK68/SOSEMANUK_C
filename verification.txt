@@ -1,0 +1,3 @@
+C vs original Python: 128/128 random cases matched (key lengths 1..32).
+GCC 14.2, C11, -Wall -Wextra -Wpedantic -Werror: compiled successfully.
+AddressSanitizer + UndefinedBehaviorSanitizer: 56/56 PASS (leak detector disabled because this execution environment does not support LeakSanitizer).
